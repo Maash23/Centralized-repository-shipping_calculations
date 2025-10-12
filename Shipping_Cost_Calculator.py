@@ -1,7 +1,4 @@
 # Here is a new update by Maash23
-
-# Here is another update by Maash23
-
 # Shipping Cost Calculator
 
 ## Input package weight and shipping rate
